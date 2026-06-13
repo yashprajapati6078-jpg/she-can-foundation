@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Can Foundation | Empowering Women, Shaping Futures</title>
+  <meta name="description" content="She Can Foundation is a non-profit organization dedicated to empowering young girls and women through education, vocational skill development, mentorship, and community-driven advocacy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="logo-link">
+        <div class="logo-icon">S</div>
+        <span>She Can</span>
+      </a>
+      <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#impact" class="nav-link">Impact</a></li>
+        <li><button class="btn btn-secondary open-modal-btn">Join Us</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content animate-on-scroll">
+        <span class="hero-tag">Empowering Change</span>
+        <h1 class="hero-title">Empowering Women,<br><span class="gradient-text">Transforming Futures</span></h1>
+        <p class="hero-description">We believe in a world where every woman has the tools, skills, and confidence to lead, innovate, and create lasting impact in her community.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary open-modal-btn">Volunteer Now</button>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image-container animate-on-scroll delay-1">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero_she_can.png" alt="She Can Foundation Empowerment" class="hero-image">
+          <!-- Interactive floating widgets -->
+          <div class="hero-card hero-card-1">
+            <div class="card-icon-container">👩‍💻</div>
+            <div class="card-info">
+              <h4>Skill Training</h4>
+              <p>Vocational & Digital Literacy</p>
+            </div>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="card-icon-container">🌱</div>
+            <div class="card-info">
+              <h4>Leadership</h4>
+              <p>Mentorship Programs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">Enabling Women To <span class="gradient-text-alt">Lead & Thrive</span></h2>
+        <p class="section-desc">She Can Foundation is committed to breaking socio-economic barriers by providing critical learning opportunities, resources, and mentorship to women globally.</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-content animate-on-scroll">
+          <h3 class="about-subtitle">Building a foundation of support, confidence, and education.</h3>
+          <p class="about-p">We understand the challenges women face in entering the workforce, initiating businesses, or pursuing technical careers. Our tailored initiatives provide safe, supportive spaces where learners can grow without fear of rejection.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-check">✓</span>
+              <div class="highlight-text">
+                <h5>Inclusive Education</h5>
+                <p>Curriculums designed for absolute beginners.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-check">✓</span>
+              <div class="highlight-text">
+                <h5>Industry Mentors</h5>
+                <p>One-on-one sessions with industry leaders.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-cards animate-on-scroll delay-1">
+          <div class="interactive-card">
+            <div class="card-num gradient-text">01</div>
+            <h4 class="card-title">Our Mission</h4>
+            <p class="card-text">To foster self-reliance, leadership, and digital literacy in women, preparing them to build resilient futures.</p>
+          </div>
+          <div class="interactive-card">
+            <div class="card-num gradient-text">02</div>
+            <h4 class="card-title">Our Vision</h4>
+            <p class="card-text">An equitable society where every girl has access to the resources and support required to achieve her full potential.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Our Programs</span>
+        <h2 class="section-title">Tailored Paths For <span class="gradient-text">Every Journey</span></h2>
+        <p class="section-desc">We offer multiple specialized courses and programs that guide women from learning basic concepts to achieving career milestones.</p>
+      </div>
+
+      <div class="programs-tabs-container animate-on-scroll">
+        <ul class="tab-nav" role="tablist">
+          <li><button class="tab-btn active" data-tab="tab-skills" role="tab" aria-selected="true">Skill Development</button></li>
+          <li><button class="tab-btn" data-tab="tab-mentorship" role="tab" aria-selected="false">Mentorship</button></li>
+          <li><button class="tab-btn" data-tab="tab-advocacy" role="tab" aria-selected="false">Advocacy & Health</button></li>
+        </ul>
+
+        <div class="tab-content">
+          <!-- Skills Development -->
+          <div class="tab-panel active" id="tab-skills" role="tabpanel">
+            <div class="panel-content">
+              <h3 class="panel-title">Empowering Careers with <span class="gradient-text">Digital Skills</span></h3>
+              <p class="panel-desc">We teach coding, web design, and digital marketing, preparing women to secure highly sought-after roles in the modern tech economy.</p>
+              <div class="panel-features">
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Web Design & Coding Bootcamps</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Entrepreneurship & Financial Literacy Modules</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Freelancing & Resume Building Workshops</span>
+                </div>
+              </div>
+            </div>
+            <div class="panel-image-container">
+              <!-- Using standard inline SVG representing tech/coding learning mockup for high-quality illustration -->
+              <svg viewBox="0 0 500 375" fill="none" class="panel-image" style="background:#1d182d;">
+                <rect x="50" y="50" width="400" height="275" rx="15" fill="#150f22" stroke="#2f214f" stroke-width="4"/>
+                <rect x="50" y="50" width="400" height="35" rx="0" fill="#261b3d"/>
+                <circle cx="75" cy="67" r="6" fill="#ef4444"/>
+                <circle cx="95" cy="67" r="6" fill="#f59e0b"/>
+                <circle cx="115" cy="67" r="6" fill="#10b981"/>
+                <text x="75" y="140" fill="#ec4899" font-family="monospace" font-size="14" font-weight="bold">&lt;div class="empower"&gt;</text>
+                <text x="100" y="170" fill="#8b5cf6" font-family="monospace" font-size="14" font-weight="bold">const sheCan = new Future();</text>
+                <text x="100" y="200" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">sheCan.enableDigitalLiteracy();</text>
+                <text x="100" y="230" fill="#10b981" font-family="monospace" font-size="14" font-weight="bold">sheCan.launchCareer();</text>
+                <text x="75" y="260" fill="#ec4899" font-family="monospace" font-size="14" font-weight="bold">&lt;/div&gt;</text>
+                <path d="M220 220 L300 280 L350 200" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+                <circle cx="350" cy="200" r="10" fill="#f59e0b" opacity="0.8"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Mentorship -->
+          <div class="tab-panel" id="tab-mentorship" role="tabpanel">
+            <div class="panel-content">
+              <h3 class="panel-title">Nurturing Leadership Through <span class="gradient-text">Mentorship</span></h3>
+              <p class="panel-desc">We pair students and early-career professionals with female executives, developers, and industry experts for structured guidance.</p>
+              <div class="panel-features">
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">1-on-1 Personalized Mentoring Relationships</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Leadership & Confidence Seminars</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Peer-led Support Communities</span>
+                </div>
+              </div>
+            </div>
+            <div class="panel-image-container">
+              <svg viewBox="0 0 500 375" fill="none" class="panel-image" style="background:#1d182d;">
+                <circle cx="180" cy="180" r="70" fill="#8b5cf6" opacity="0.2"/>
+                <circle cx="320" cy="180" r="70" fill="#ec4899" opacity="0.2"/>
+                <line x1="180" y1="180" x2="320" y2="180" stroke="#f59e0b" stroke-width="4" stroke-dasharray="8 6"/>
+                <circle cx="180" cy="180" r="45" fill="#8b5cf6"/>
+                <circle cx="320" cy="180" r="45" fill="#ec4899"/>
+                <text x="180" y="185" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Mentor</text>
+                <text x="320" y="185" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Mentee</text>
+                <path d="M250 140 Q250 110 210 110" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" fill="none"/>
+                <path d="M250 220 Q250 250 290 250" stroke="#ec4899" stroke-width="3" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Advocacy & Health -->
+          <div class="tab-panel" id="tab-advocacy" role="tabpanel">
+            <div class="panel-content">
+              <h3 class="panel-title">Fostering Health and <span class="gradient-text">Self-Advocacy</span></h3>
+              <p class="panel-desc">Empowering women extends to awareness of health, body positivity, wellness, and understanding basic legal & social rights.</p>
+              <div class="panel-features">
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Self-Defense & Legal Rights Awareness Seminars</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Wellness, Mental Health, and Body Positivity Circles</span>
+                </div>
+                <div class="panel-feature-item">
+                  <div class="feature-bullet"></div>
+                  <span class="feature-text">Community-centered Advocacy Projects</span>
+                </div>
+              </div>
+            </div>
+            <div class="panel-image-container">
+              <svg viewBox="0 0 500 375" fill="none" class="panel-image" style="background:#1d182d;">
+                <path d="M250 80 C180 80, 150 150, 150 200 C150 260, 190 300, 250 300 C310 300, 350 260, 350 200 C350 150, 320 80, 250 80 Z" fill="none" stroke="#ec4899" stroke-width="5" opacity="0.3"/>
+                <circle cx="250" cy="190" r="50" fill="#ec4899" opacity="0.2"/>
+                <path d="M250 140 L250 240 M200 190 L300 190" stroke="#ec4899" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+                <text x="250" y="330" fill="#8b5cf6" font-size="18" font-weight="bold" text-anchor="middle">Care, Support & Advocacy</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section id="impact" class="section impact-bg">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Our Impact</span>
+        <h2 class="section-title">The Real Impact We <span class="gradient-text-alt">Create Together</span></h2>
+        <p class="section-desc">Through the support of partners, donors, and volunteers, we've helped hundreds of women unlock their confidence and achieve independence.</p>
+      </div>
+
+      <!-- Impact Stats (Tickers) -->
+      <div class="stats-grid animate-on-scroll">
+        <div class="stat-box">
+          <div class="stat-number gradient-text" data-target="5000" id="stat-lives">0</div>
+          <div class="stat-label">Lives Empowered</div>
+        </div>
+        <div class="stat-box animate-on-scroll delay-1">
+          <div class="stat-number gradient-text" data-target="250" id="stat-vols">0</div>
+          <div class="stat-label">Active Volunteers</div>
+        </div>
+        <div class="stat-box animate-on-scroll delay-2">
+          <div class="stat-number gradient-text" data-target="1200" id="stat-hours">0</div>
+          <div class="stat-label">Mentorship Hours</div>
+        </div>
+        <div class="stat-box animate-on-scroll delay-3">
+          <div class="stat-number gradient-text" data-target="15" id="stat-centers">0</div>
+          <div class="stat-label">Community Chapters</div>
+        </div>
+      </div>
+
+      <!-- Impact Calculator Simulator -->
+      <div class="calculator-card animate-on-scroll">
+        <h3 class="calc-title">Interactive Impact Simulator</h3>
+        <div class="calc-sliders">
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <span>Your Contribution (USD / month)</span>
+              <span class="slider-value" id="donation-val">$50</span>
+            </div>
+            <input type="range" id="donation-slider" min="10" max="500" value="50" step="10" aria-label="Donation contribution in USD">
+          </div>
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <span>Weekly Volunteering Hours</span>
+              <span class="slider-value" id="hours-val">4 Hours</span>
+            </div>
+            <input type="range" id="hours-slider" min="0" max="20" value="4" step="1" aria-label="Weekly volunteering hours">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="result-item">
+            <div class="result-value gradient-text" id="calc-students">2</div>
+            <div class="result-label">Students Funded Yearly</div>
+          </div>
+          <div class="result-item">
+            <div class="result-value gradient-text" id="calc-mentoring">208</div>
+            <div class="result-label">Mentees Mentored Yearly</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner animate-on-scroll">
+        <div class="cta-banner-content">
+          <h2>Be a Catalyst for <span class="gradient-text">Empowering Women</span></h2>
+          <p>Whether you give your time, make a donation, or share your knowledge, your support has the power to change a life forever.</p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+            <button class="btn btn-primary open-modal-btn">Join as Volunteer</button>
+            <button class="btn btn-secondary open-modal-btn">Inquire/Support</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-icon">S</div>
+          <span>She Can</span>
+        </a>
+        <p class="footer-desc">Supporting and empowering young girls and women globally to lead fearlessly, design futures, and achieve social independence.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">💼</a>
+          <a href="#" class="social-btn" aria-label="YouTube">📺</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="#home">Home</a></li>
+          <li class="footer-link"><a href="#about">About</a></li>
+          <li class="footer-link"><a href="#programs">Programs</a></li>
+          <li class="footer-link"><a href="#impact">Impact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to our newsletter to receive updates on bootcamp applications and community programs.</p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Your email address" class="form-input-box" required aria-label="Email Address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 She Can Foundation. All rights reserved.</p>
+      <p>Designed with ❤️ for Women Empowerment</p>
+    </div>
+  </footer>
+
+  <!-- Volunteer/Contact Modal -->
+  <div class="modal-overlay" id="volunteer-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      
+      <!-- Success Message overlay (initially hidden) -->
+      <div class="success-overlay" id="success-overlay">
+        <div class="success-icon">✓</div>
+        <h3 class="success-title gradient-text">Thank You!</h3>
+        <p class="success-desc">We've received your application. A member of our community team will reach out to you within 48 hours to discuss the next steps.</p>
+        <button class="btn btn-primary" id="success-close-btn">Close Window</button>
+      </div>
+
+      <div class="modal-header">
+        <h3 class="modal-title">Join the <span class="gradient-text">She Can Community</span></h3>
+        <p class="modal-desc">Fill out this quick form and help us build a supportive future for women.</p>
+      </div>
+      
+      <form class="modal-form" id="volunteer-form">
+        <div class="form-group">
+          <label for="user-name" class="form-label">Full Name</label>
+          <input type="text" id="user-name" class="form-input-box" placeholder="Enter your name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="user-email" class="form-label">Email Address</label>
+          <input type="email" id="user-email" class="form-input-box" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-role" class="form-label">How would you like to contribute?</label>
+          <select id="user-role" class="form-select" required>
+            <option value="" disabled selected>Select an option</option>
+            <option value="coding-trainer">Teach Coding / Web Design</option>
+            <option value="career-mentor">1-on-1 Mentorship</option>
+            <option value="advocate">Community Advocacy & Wellness Support</option>
+            <option value="donation">Donation / Partnership Inquiry</option>
+            <option value="general">Other Volunteer Activities</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="user-msg" class="form-label">Tell us a bit about yourself</label>
+          <textarea id="user-msg" class="form-input-box" placeholder="Share your experience, motivations or any questions..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width:100%;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
